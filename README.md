@@ -48,4 +48,4 @@ ORCID: https://orcid.org/0000-0002-7434-467X
 ### Video Tutorial
 Watch the following video to learn how to use QECTE.x:
 
-[How_to_Run]()
+[How_to_Run](https://github.com/ashkanshekaari/ISLAND-Ising-Spin-Lattice-ANalysis-and-Dynamics-/issues/1#issue-7298804425)
