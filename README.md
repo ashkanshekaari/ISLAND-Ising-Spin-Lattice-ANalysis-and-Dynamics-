@@ -33,7 +33,7 @@ For theoretical details and the underlying physical model, please refer to the f
 
 **A. Shekaari and M. Jafari, *Theory and Simulation of the Ising Model*, [arXiv:2105.00841](https://arxiv.org/abs/2105.00841).**
 
-Also cite the paper in case you use ISLAND in your research.
+Please, also cite the paper in case you use ISLAND in your research.
 
 ### How to run
 Make the executable file runnable and launch the application:
