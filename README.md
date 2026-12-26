@@ -27,7 +27,9 @@ ISLAND generates a data file with format `Ising_{dimension}_{timestamp}.dat`, co
 ***
 ### Theory, citation, and acknowledgement
 For theoretical details and the underlying physical model, please refer to the following paper:
+
 **A. Shekaari and M. Jafari, *Theory and Simulation of the Ising Model*, [arXiv:2105.00841](https://arxiv.org/abs/2105.00841).**
+
 Please, also cite the paper in case you use ISLAND in your research.
 ***
 ### How to run
@@ -40,8 +42,10 @@ Alternatively, right-click the `ISLAND.x` file and select **Execute** to launch 
 ***
 ### Author
 **Ashkan Shekaari, Ph.D.**
+
 ORCID: https://orcid.org/0000-0002-7434-467X
 ***
 ### Video Tutorial
 Watch the following video to learn how to use QECTE.x:
+
 [How_to_Run]()
