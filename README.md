@@ -31,7 +31,7 @@ ISLAND generates a data file with format `Ising_{dimension}_{timestamp}.dat`, co
 
 For theoretical details and the underlying physical model, please refer to the following paper:
 
-A. Shekaari and M. Jafari, *Theory and Simulation of the Ising Model*, [arXiv:2105.00841](https://arxiv.org/abs/2105.00841).
+**A. Shekaari and M. Jafari, *Theory and Simulation of the Ising Model*, [arXiv:2105.00841](https://arxiv.org/abs/2105.00841).**
 
 Also cite the paper in case you use ISLAND in your research.
 
