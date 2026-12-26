@@ -29,10 +29,9 @@ ISLAND provides eight adjustable parameters to control the Monte Carlo simulatio
 ### Output Results
 ISLAND generates a data file with format `Ising_{dimension}_{timestamp}.dat`, containing nine columns: (1) inverse temperature (beta), (2) temperature (T), (3) internal energy (E), (4) magnetization (M), (5) heat capacity (Cv), (6) magnetic susceptibility (Chi), (7) acceptance rate, (8) entropy (S), and (9) Helmholtz free energy (F). The file can be directly plotted and analyzed using tools such as Gnuplot.
 
+### Theory, citation, and acknowledgement
 For theoretical details and the underlying physical model, please refer to the following paper:
-
 **A. Shekaari and M. Jafari, *Theory and Simulation of the Ising Model*, [arXiv:2105.00841](https://arxiv.org/abs/2105.00841).**
-
 Please, also cite the paper in case you use ISLAND in your research.
 
 ### How to run
