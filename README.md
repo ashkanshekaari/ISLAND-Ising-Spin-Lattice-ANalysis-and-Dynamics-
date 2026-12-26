@@ -1,6 +1,5 @@
 ### ISLAND (Ising Spin Lattice ANalysis and Dynamics)
 ISLAND is a computational physics application designed to simulate and analyze the Ising model using Monte Carlo methods. It investigates the thermodynamic behavior of interacting spin lattices in two and three dimensions.
-
 [![](.svg)]()
 ***
 **Version:** 1.0.0  
@@ -33,7 +32,6 @@ Please, also cite the paper in case you use ISLAND in your research.
 ***
 ### How to run
 Make the executable file runnable and launch the application:
-
 ```bash
 chmod +x ISLAND.x
 ./ISLAND.x
@@ -46,5 +44,4 @@ ORCID: https://orcid.org/0000-0002-7434-467X
 ***
 ### Video Tutorial
 Watch the following video to learn how to use QECTE.x:
-
 [How_to_Run]()
